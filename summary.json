@@ -1,0 +1,46 @@
+{
+  "records": 996,
+  "duplicate_content_rows": 0,
+  "categories": [
+    {
+      "category": "Coding",
+      "records": 522
+    },
+    {
+      "category": "Human Resources",
+      "records": 215
+    },
+    {
+      "category": "Marketing",
+      "records": 107
+    },
+    {
+      "category": "Customer Service",
+      "records": 104
+    },
+    {
+      "category": "Business",
+      "records": 22
+    },
+    {
+      "category": "Finance",
+      "records": 9
+    },
+    {
+      "category": "Productivity",
+      "records": 9
+    },
+    {
+      "category": "Education",
+      "records": 4
+    },
+    {
+      "category": "Design",
+      "records": 2
+    },
+    {
+      "category": "Writing",
+      "records": 2
+    }
+  ]
+}
